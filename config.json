@@ -1,0 +1,8 @@
+{
+  "public.api_origin": "https://fotostack-test.taileb28bd.ts.net",
+  "web.store_url": "",
+  "web.read_deadline": "10s",
+  "web.preview_deadline": "20s",
+  "web.retry_backoff": "1s",
+  "web.retry_backoff_max": "30s"
+}
