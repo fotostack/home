@@ -3,7 +3,7 @@
 3:I[39756,["$2"],"default"]
 4:I[37457,["$2"],"default"]
 5:"/_next/static/chunks/2dkukv-gos4nn.js"
-6:"/_next/static/chunks/2-jq8nq_3izuu.js"
+6:"/_next/static/chunks/0u11rctbogyrg.js"
 7:I[42923,["$2","$5","$6"],"Shell"]
 b:I[97367,["$2"],"OutletBoundary"]
 c:"$Sreact.suspense"
@@ -12,11 +12,11 @@ f:"ViewportBoundary"
 11:"MetadataBoundary"
 12:I[97367,["$2"],"$11"]
 13:I[27201,["$2"],"IconMark"]
-:HL["/_next/static/chunks/1fv0opme05jx_.css","style"]
-:HL["/_next/static/chunks/2i73zik27p384.css","style"]
+:HL["/_next/static/chunks/2o4nizf_rfxkk.css","style"]
+:HL["/_next/static/chunks/345cgf9qpk6tc.css","style"]
 9:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i73zik27p384.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2dkukv-gos4nn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2-jq8nq_3izuu.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1fv0opme05jx_.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","style":{"--site-reveal-delay":"8000ms"},"suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(/^\\/(i|c|s|v)\\/[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\\/?$/.test(location.pathname))document.documentElement.setAttribute(\"data-link\",\"\")"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","$L7",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i73zik27p384.css","precedence":"next"}]]]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fotostack"}],["$","meta","1",{"name":"description","content":"Snap. Match. Share."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0amqfr8-gzwna.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","3",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"503f90841d0fe35976571240f88ba841e0d2d358"}
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/345cgf9qpk6tc.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2dkukv-gos4nn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0u11rctbogyrg.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2o4nizf_rfxkk.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","style":{"--site-reveal-delay":"8000ms"},"suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(/^\\/(i|c|s|v)\\/[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\\/?$/.test(location.pathname))document.documentElement.setAttribute(\"data-link\",\"\")"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","$L7",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/345cgf9qpk6tc.css","precedence":"next"}]]]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fotostack"}],["$","meta","1",{"name":"description","content":"Snap. Match. Share."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.0amqfr8-gzwna.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","3",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"f756a8e806da96d236aeb79f5d5073e03cb1f644"}
 d:null
 9:300
 16:true
