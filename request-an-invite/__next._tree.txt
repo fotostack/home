@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/35szqhhz60g4z.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"request-an-invite","h":96,"c":"$Q2"}]]
-0:{"b":"725d86665bdd3587cfc02ab48ff319970929da5c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"16fd534246be672068f508634964a326675fb19c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
