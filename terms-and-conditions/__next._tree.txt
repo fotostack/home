@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/3to31jnog8aiw.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"terms-and-conditions","h":96,"c":"$Q2"}]]
-0:{"b":"7f09953c4eeb356aee74c2365ea9222037f328b6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"98f7cd711b47d83d700e25c90fa38f829a14ad56","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
