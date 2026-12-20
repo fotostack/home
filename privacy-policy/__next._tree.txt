@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/3to31jnog8aiw.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacy-policy","h":96,"c":"$Q2"}]]
-0:{"b":"6b858edac8c872ab91f592971d3d08a003ba8e9e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ae11b6673f304a29cfdd0057b07170fceca5acfe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
